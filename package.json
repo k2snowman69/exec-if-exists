@@ -10,7 +10,7 @@
   "devDependencies": {
     "@release-it/keep-a-changelog": "8.0.1",
     "@snowcoders/renovate-config": "3.0.0-beta.17",
-    "@types/which": "3.0.4",
+    "@types/which": "3.0.5",
     "@typescript-eslint/eslint-plugin": "8.35.1",
     "@typescript-eslint/parser": "8.35.1",
     "changelog-updater": "2.0.3",
